@@ -1,4 +1,4 @@
-import Couple from './Couple.jsx';
+import Nirapara from './Nirapara.jsx';
 import Gopuram, { PASTEL, GILDED } from './Gopuram.jsx';
 import Lamp from './Lamp.jsx';
 import { BananaLeaf, Marigold } from './Flora.jsx';
@@ -6,7 +6,7 @@ import { Cloud, Lotus, LotusShape } from './Ornaments.jsx';
 
 const range = (n) => Array.from({ length: n }, (_, i) => i);
 
-// Paper-cut wedding stage with the couple.
+// Paper-cut wedding stage with the nirapara.
 export function PaperStage({ photo, alt }) {
   return (
     <div className="stage">
@@ -20,7 +20,7 @@ export function PaperStage({ photo, alt }) {
       <BananaLeaf className="stage-leaf l2" />
       <BananaLeaf className="stage-leaf r1" />
       <BananaLeaf className="stage-leaf r2" />
-      {photo ? <img className="stage-photo" src={photo} alt={alt} /> : <Couple className="stage-couple" />}
+      {photo ? <img className="stage-photo" src={photo} alt={alt} /> : <Nirapara className="stage-offering" />}
       <Lamp className="stage-lamp left" />
       <Lamp className="stage-lamp right" />
       <Lotus className="stage-lotus left" />
