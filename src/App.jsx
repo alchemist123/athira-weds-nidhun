@@ -3,7 +3,7 @@ import Textures from './art/Textures.jsx';
 import Doors from './sections/Doors.jsx';
 import Hero from './sections/Hero.jsx';
 import Invitation from './sections/Invitation.jsx';
-import { Haldi, Wedding } from './sections/Events.jsx';
+import { Wedding } from './sections/Events.jsx';
 import { TwoOfThem, Countdown, Rsvp } from './sections/Closing.jsx';
 import { createMusic } from './music.js';
 import { media } from './wedding.js';
@@ -53,7 +53,6 @@ export default function App() {
       <main className={open ? 'opened' : ''} inert={!open}>
         <Hero />
         <Invitation />
-        <Haldi />
         <Wedding />
         <TwoOfThem />
         <Countdown />

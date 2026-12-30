@@ -3,14 +3,13 @@ import { useEffect } from 'react';
 // Things that soak into the page as the guest reaches them.
 const REVEAL = [
   '.carved > .crown', '.carved-body > *', '.carved-base',
-  '.haldi > :not(.haldi-lotus, .garlands)',
   '.ceremony > :not(.bells, .flourish, .places)', '.panel',
   '.pair > .title', '.pair > p',
   '.countdown > .title', '.countdown dl',
 ].join(',');
 
 // Scenes whose own layers animate once they are on screen (see styles.css).
-const SCENES = '.stage, .finale, .haldi, .countdown, .ceremony, .rsvp';
+const SCENES = '.stage, .finale, .countdown, .ceremony, .rsvp';
 
 export function useReveal(active) {
   useEffect(() => {

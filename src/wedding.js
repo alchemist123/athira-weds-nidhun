@@ -13,9 +13,6 @@ export const groomFamily = {
   grandparents: 'Grand son of Raman (Late) & Rugmani (Late)',
 };
 
-// Add a mapUrl here if you want a map button for the Haldi.
-export const haldi = { date: 'Sunday, 24 January 2027', time: 'Evening, from 5:00 PM', venue: 'At our home, Vattethuparambil (H), Kizhakkepram, N. Paravoor', mapUrl: '' };
-
 export const wedding = {
   dateText: 'Tuesday, 26 January 2027',
   timeText: '8:15 AM to 9:45 AM',

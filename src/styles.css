@@ -93,14 +93,6 @@ a { color: inherit; }
 .grand { font-weight: 700; font-size: 1rem; max-width: 36ch; margin: 0.4rem auto 0; }
 .amp { font: 400 2.6rem var(--script); color: var(--gold); margin: 1rem 0 0; }
 
-/* haldi */
-.haldi { position: relative; overflow: hidden; background: radial-gradient(circle at 50% 40%, #ffe79a, #ffc61a 65%, #e98f06); color: #4a2400; padding: 0 1.2rem 4rem; }
-.haldi .garlands { margin-bottom: 1rem; }
-.uruli { width: min(80vw, 360px); margin: 1.5rem auto; overflow: visible; }
-.haldi-lotus { position: absolute; bottom: 0; width: clamp(110px, 24vw, 260px); }
-.haldi-lotus.left { left: -40px; rotate: 18deg; }
-.haldi-lotus.right { right: -40px; rotate: -18deg; }
-.haldi .btn { margin-top: 1rem; }
 
 /* maroon and gold panels */
 .royal { position: relative; overflow: hidden; background: radial-gradient(circle at 50% 20%, #7a1a22, var(--maroon) 55%, #2e070b); color: var(--parchment); border-block: 6px solid var(--gold); box-shadow: inset 0 0 0 3px #2e070b, inset 0 0 0 6px var(--gold-light); }
@@ -227,15 +219,11 @@ a { color: inherit; }
 .finale.play > .finale-front { animation-delay: 0.7s; }
 .countdown.waiting .branch, .countdown.waiting .hills { opacity: 0; }
 .countdown.play .branch, .countdown.play .hills { opacity: 1; animation: rise 1.8s ease backwards; }
-.haldi.play .uruli > * { animation: drop 0.9s cubic-bezier(0.3, 1.4, 0.5, 1) backwards; }
-.haldi.play .uruli > :nth-child(n + 3) { animation-delay: 0.35s; }
-.haldi.play .uruli > :nth-child(n + 5) { animation-delay: 0.65s; }
 .royal.play .bells { animation: lower 1.6s cubic-bezier(0.2, 0.9, 0.3, 1.2) backwards; }
 .royal.play .flourish { animation: rise 1.6s ease backwards; }
 @keyframes rise { from { opacity: 0; translate: 0 60px; } }
 @keyframes from-left { from { opacity: 0; translate: -70px 30px; } }
 @keyframes from-right { from { opacity: 0; translate: 70px 30px; } }
-@keyframes drop { from { opacity: 0; translate: 0 -40px; } }
 @keyframes lower { from { translate: 0 -100%; } }
 
 /* drifting petals */
